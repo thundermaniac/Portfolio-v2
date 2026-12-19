@@ -38,6 +38,16 @@
     "./src/scripts/sync-numbers.mts"
   ],
   "exclude": [
-    "node_modules"
+    "node_modules",
+    "src/features/doc",
+    "src/features/blog",
+    "src/features/blocks",
+    "src/features/bookmark",
+    "src/features/craft",
+    "src/features/font",
+    "src/features/sponsor",
+    "src/components/command-menu.tsx",
+    "src/components/mdx.tsx",
+    "src/lib/remark-component.ts"
   ]
 }
